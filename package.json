@@ -3,16 +3,18 @@
   "version": "1.0.0",
   "private": true,
   "scripts": {
-    "dev": "next dev --hostname 127.0.0.1",
-    "build": "next build",
+    "dev": "node init && next dev --hostname 127.0.0.1",
+    "build": "node init && next build",
     "typecheck": "tsc --noEmit",
-    "start": "next start --hostname 127.0.0.1"
+    "start": "node init && next start --hostname 127.0.0.1"
   },
   "dependencies": {
+    "dotenv": "^8.2.0",
+    "lucide-react": "latest",
     "next": "latest",
+    "node-fetch": "^3.3.2",
     "react": "latest",
-    "react-dom": "latest",
-    "lucide-react": "latest"
+    "react-dom": "latest"
   },
   "devDependencies": {
     "typescript": "latest",
