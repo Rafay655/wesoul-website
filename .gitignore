@@ -2,6 +2,10 @@
 node_modules/
 # Old static exports and local configuration
 out/
-.env*
 !.env.example
 assets/print/
+branch_structure.json
+temp_auto_push.bat
+temp_interactive_push.bat
+.gitignore
+config.bat
